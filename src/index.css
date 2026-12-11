@@ -190,10 +190,10 @@ footer a:hover{color:var(--gold-light)}
   .title h2{gap:12px;white-space:nowrap;font-size:30px}
   .title h2::before,.title h2::after{width:26px}
   .cats .cat:last-child,.grid .card:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
-  .hero{--img-h:min(460px,112vw);height:calc(var(--img-h) + 310px)}
+  .hero{--img-h:min(500px,120vw);height:calc(var(--img-h) + 280px)}
   .slide{background:var(--sbg,#3a0a18)}
   .slide.active .bg{transform:none}
-  .slide .bg{bottom:auto;height:var(--img-h);background-position:center 20%;background-size:cover}
+  .slide .bg{bottom:auto;height:var(--img-h);background-position:center center;background-size:cover}
   .slide .shade{bottom:auto;height:var(--img-h);background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,transparent 35%,var(--sbg,#3a0a18) 98%) !important}
   .slide .content{padding:0 24px 58px;justify-content:flex-end}
   .slide h2{font-size:clamp(36px,10vw,52px);margin:10px 0 10px}
