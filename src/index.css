@@ -193,7 +193,7 @@ footer a:hover{color:var(--gold-light)}
   header{position:static}
   .title h2{gap:12px;white-space:nowrap;font-size:30px}
   .title h2::before,.title h2::after{width:26px}
-  .cats .cat:last-child,.grid .card:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
+  .cats .cat:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}
   .hero{--img-h:min(500px,120vw);height:calc(var(--img-h) + 280px)}
   .slide{background:var(--sbg,#3a0a18)}
   .slide.active .bg{transform:none}
@@ -215,5 +215,6 @@ footer a:hover{color:var(--gold-light)}
 }
 @media(max-width:520px){
   .slide .bg{background-position:center 30%;background-size:cover}
+  .grid{grid-template-columns:1fr}
   .fgrid{grid-template-columns:1fr}
 }
