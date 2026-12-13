@@ -36,3 +36,7 @@ Thumbs.db
 
 # Vercel
 .vercel
+
+# Backend (exclude from this repo)
+backend/
+simha-react/
